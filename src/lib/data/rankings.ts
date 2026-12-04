@@ -19,7 +19,7 @@ export const rankings: Perspective[] = [
       },
       {
         "id": "gwm-pseries-2023-2514157",
-        "reason": "High inspection priority at J$3.99M: newer than the budget Rangers with substantial payment headroom. Promotion depends on condition, history and practical parts support."
+        "reason": "High inspection priority at J$3.99M: newer than the budget Rangers with substantial payment headroom. Promotion depends on condition, history and practical parts support. Dec 4: original JaCars advertisement expired; matching direct JusDrive stock page 102658 remains reachable at the same price with 87,647 km. Dealer stock and 4WD remain unconfirmed; no viewing recommendation until stock is confirmed."
       },
       {
         "id": "ranger-2019-2529367",
