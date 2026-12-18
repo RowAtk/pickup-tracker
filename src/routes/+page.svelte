@@ -75,13 +75,14 @@
     if (restored) saveBrowsingState();
   });
 </script>
-<svelte:head><title>Pickup Tracker | Jamaica</title><meta name="description" content="Pickup truck shortlist, watchlist and purchase research." /></svelte:head>
+<svelte:head><title>Pickup Tracker | Jamaica</title><meta name="description" content="Final pickup selection and archived Jamaican pickup rankings, shortlist and watchlist." /></svelte:head>
 <div class="min-h-screen bg-zinc-950 text-zinc-100">
-  <header class="border-b border-zinc-800/80"><div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5"><a href="/" class="text-xl font-bold tracking-tight">PICKUP<span class="text-amber-400">/</span>TRACKER</a><div class="flex flex-wrap items-center gap-3"><a href="/tyres" class="rounded-lg border border-zinc-700 px-3 py-2 text-xs font-bold text-amber-400 hover:border-amber-400">Tyre shortlist →</a><a href="/new-pickups" class="rounded-lg bg-amber-400 px-3 py-2 text-xs font-bold text-zinc-950 hover:bg-amber-300">New pickup ranking →</a><span class="rounded-full border border-zinc-700 px-3 py-1 text-xs text-zinc-400">Jamaica · Vehicle hunt</span></div></div></header>
+  <header class="border-b border-zinc-800/80"><div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5"><a href="/" class="text-xl font-bold tracking-tight">PICKUP<span class="text-amber-400">/</span>TRACKER</a><div class="flex flex-wrap items-center gap-3"><a href="/tyres" class="rounded-lg border border-zinc-700 px-3 py-2 text-xs font-bold text-amber-400 hover:border-amber-400">Tyre shortlist →</a><a href="/new-pickups" class="rounded-lg bg-amber-400 px-3 py-2 text-xs font-bold text-zinc-950 hover:bg-amber-300">New pickup ranking →</a><span class="rounded-full border border-zinc-700 px-3 py-1 text-xs text-zinc-400">Jamaica · Search complete</span></div></div></header>
   <main class="mx-auto max-w-6xl px-5 py-12">
-    <p class="mb-3 text-xs font-semibold uppercase tracking-[.25em] text-amber-400">The search for the right truck</p>
-    <h1 class="max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">Every contender.<br/><span class="text-zinc-500">One place.</span></h1>
-    <p class="mt-5 max-w-2xl text-zinc-400">A living shortlist of pickups, prices, mileage, listings and research. Figures are asking prices and may change.</p><a href="/new-pickups" class="mt-5 inline-flex items-center rounded-xl border border-amber-400/60 bg-amber-400/10 px-4 py-3 text-sm font-semibold text-amber-300 hover:bg-amber-400/20">Explore the separate 18-truck new-pickup ranking · Price, looks, long-term reliability, warranty →</a>
+    <p class="mb-3 text-xs font-semibold uppercase tracking-[.25em] text-amber-400">Final result · 18 December 2026</p>
+    <h1 class="max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">2027 MAXUS T60 MAX PLUS</h1>
+    <p class="mt-4 inline-flex rounded-full border border-amber-400/60 bg-amber-400/10 px-4 py-1.5 text-sm font-bold text-amber-300">Winner · Blanc White</p>
+    <p class="mt-5 max-w-2xl text-zinc-400">The search is complete. The rankings, shortlist and watchlist below are preserved as they stood when the search closed.</p><a href="/new-pickups" class="mt-5 inline-flex items-center rounded-xl border border-amber-400/60 bg-amber-400/10 px-4 py-3 text-sm font-semibold text-amber-300 hover:bg-amber-400/20">Browse the archived 18-truck new-pickup ranking · Price, looks, long-term reliability, warranty →</a>
     <div class="mt-9 grid gap-3 sm:grid-cols-3">
       <div class="rounded-xl border border-zinc-800 bg-zinc-900 p-5"><div class="text-3xl font-bold">{vehicles.filter(v=>v.status==='shortlist').length}</div><div class="mt-1 text-sm text-zinc-400">Recorded shortlist entries</div></div>
       <div class="rounded-xl border border-zinc-800 bg-zinc-900 p-5"><div class="text-3xl font-bold">{vehicles.filter(v=>v.status==='watchlist').length}</div><div class="mt-1 text-sm text-zinc-400">Watchlist entries</div></div>
@@ -101,7 +102,7 @@
     <p class="mt-3 max-w-3xl text-sm text-zinc-400">{perspective.description}</p>
     {#if ranking === 'gemini' || ranking === 'original'}<p class="mt-2 max-w-3xl text-xs text-amber-300">Loan corrections: 2021 Wildtrak uses five years in 2026, not six. New Rely and Ranger XL can fit the staff loan-payment target under the supplied terms. Fees, insurance and eligibility still require confirmation.</p>{/if}
     <label class="mt-4 flex items-center gap-2 text-sm text-zinc-400"><input type="checkbox" bind:checked={showUnavailable} /> Show sold and expired historical listings</label>
-    <p class="mt-5 text-xs text-zinc-500">Inventory is still being reconciled. Rankings are provisional research opinions; prices and listing availability should be verified.</p>
+    <p class="mt-5 text-xs text-zinc-500">Archived snapshot. Prices and availability reflect the research at the time, not current offers.</p>
     <div class="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
       {#each visible as vehicle (vehicle.id)}
       <article class="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900">

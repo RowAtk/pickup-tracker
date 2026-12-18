@@ -37,9 +37,13 @@
   </header>
 
   <main class="mx-auto max-w-6xl px-5 py-10 sm:py-12">
-    <p class="mb-3 text-xs font-semibold uppercase tracking-[.25em] text-amber-400">Separate ranking · Updated 3 November 2026</p>
+    <p class="mb-3 text-xs font-semibold uppercase tracking-[.25em] text-amber-400">Archived ranking · Last updated 3 November 2026</p>
     <h1 class="max-w-4xl text-4xl font-bold tracking-tight sm:text-6xl">Brand-new pickups.<br/><span class="text-zinc-500">Long-term ownership first.</span></h1>
-    <p class="mt-5 max-w-3xl leading-relaxed text-zinc-400">An independent ranking of 18 new trucks in Jamaica, balancing appearance, long-term reliability, purchase price, local servicing and warranty. The existing used-pickup shortlist, hybrid ranking, Gemini ranking and watchlist are unchanged.</p>
+    <p class="mt-5 max-w-3xl leading-relaxed text-zinc-400">An independent ranking of 18 new trucks in Jamaica, balancing appearance, long-term reliability, purchase price, local servicing and warranty. This historical ranking is preserved unchanged. Prices and availability are not current offers.</p>
+
+    <aside class="mt-6 rounded-xl border border-amber-400/50 bg-amber-400/10 p-4 text-sm text-zinc-200" aria-label="Final purchase decision">
+      <strong class="text-amber-300">Final purchase: 2027 MAXUS T60 MAX PLUS (Blanc White).</strong> The buyer’s choice is separate from the archived comparison scores.
+    </aside>
 
     <div class="mt-8 grid gap-3 sm:grid-cols-3">
       <div class="rounded-xl border border-zinc-800 bg-zinc-900 p-5">
