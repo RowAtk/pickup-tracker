@@ -61,6 +61,10 @@ export const rankings: Perspective[] = [
         "reason": ""
       },
       {
+        "id": "ranger-xlt-2023-autoads-11g4",
+        "reason": "Dec 18 conditional inspection priority: JaCars individual ad twice shows J$5.3M (reduced from J$5.7M), 55,342 km, 2023 white RHD automatic 3.2L diesel, seller-described 4WD/KIG purchase. With J$1.1M down over 72 months, J$63.8k at 3% and J$73.6k at 8%; J$1.2M down J$62.3k/J$71.9k. Five-year term exceeds 8% ceiling. Loan only; six-year eligibility and separate liquidity for insurance/repairs required. Established local Ford servicing and relatively young maturity age favor long-term ownership versus older or high-mileage pickups; maintenance, warranty, actual configuration, private/work history and condition still unverified. Confirm seller price/availability, KIG records, VIN and independent inspection. AutoAds snapshots conflict; rely on current JaCars ad only. Provisional rank #2, not purchase-ready; prior order preserved."
+      },
+      {
         "id": "maxus-t60-auto-2026",
         "reason": ""
       },
